@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/azure-rule?ref=github)
 
-![Azure Rule template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20948-f970-77aa-9707-69ea866ee9b1/1796160746874.webp)
+![Azure Rule](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20948-f970-77aa-9707-69ea866ee9b1/1796160746874.webp)
 
 [Download the sample PDF](azure-rule.pdf)
 
