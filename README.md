@@ -17,6 +17,14 @@ A clean one-column resume with a bold name, blue small-caps section titles and t
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+A clean one-column resume with a bold name, blue small-caps section titles and thin grey rules.
+
+## Keywords
+
+Azure Rule resume template, Azure Rule resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
